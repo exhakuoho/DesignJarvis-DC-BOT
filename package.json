@@ -1,0 +1,14 @@
+{
+  "name": "discord-notion-bot",
+  "version": "1.0.0",
+  "description": "Discord Bot integrated with Notion Tasks Database",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js"
+  },
+  "dependencies": {
+    "discord.js": "^14.0.0",
+    "@notionhq/client": "^2.2.15",
+    "dotenv": "^16.0.0"
+  }
+}

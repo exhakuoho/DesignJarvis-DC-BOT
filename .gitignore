@@ -1,0 +1,13 @@
+# 環境變數（含 token，絕對不能上傳到 GitHub）
+.env
+
+# Node.js 依賴
+node_modules/
+
+# Windows 系統檔案
+Thumbs.db
+Desktop.ini
+
+# 日誌
+*.log
+npm-debug.log*
